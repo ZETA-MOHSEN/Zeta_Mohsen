@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اختبار مفردات اللغة الإنجليزية</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Tajawal (Arabic) & Inter (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Tajawal', 'Inter', 'sans-serif'],
+            en: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Tajawal', 'Inter', sans-serif;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    .font-en {
+      font-family: 'Inter', 'Tajawal', sans-serif;
+    }
+    .fade-in {
+      animation: fadeIn 0.25s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .progress-ring-circle {
+      transition: stroke-dashoffset 0.6s ease-out;
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 dark:bg-black dark:text-white min-h-screen flex flex-col">
+
+  <!-- Top Navigation Header -->
+  <header class="w-full border-b border-slate-200 dark:border-indigo-500/20 bg-white/90 dark:bg-[#050508]/90 backdrop-blur sticky top-0 z-30">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <button id="headerHomeBtn" type="button" class="flex items-center gap-2.5 font-extrabold text-lg sm:text-xl tracking-tight text-indigo-600 dark:text-indigo-400 hover:opacity-80 transition">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center shadow-md shadow-indigo-500/25">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+        </span>
+        <span class="bg-gradient-to-l from-indigo-600 to-violet-600 dark:from-indigo-400 dark:to-violet-400 bg-clip-text text-transparent">اختبار مفردات اللغة الإنجليزية</span>
+      </button>
+
+      <!-- Dark / Light Mode Toggle -->
+      <button id="themeToggle" type="button" aria-label="تبديل المظهر"
+        class="p-2.5 rounded-xl border border-slate-200 dark:border-indigo-500/30 bg-slate-100 dark:bg-[#0e0e16] text-slate-700 dark:text-amber-300 hover:bg-slate-200 dark:hover:bg-[#161624] transition">
+        <svg id="sunIcon" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+        </svg>
+        <svg id="moonIcon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 w-full max-w-4xl mx-auto px-4 sm:px-6 py-8">
+
+    <!-- ==================== 1. HOME / SETUP SCREEN (ARABIC RTL) ==================== -->
+    <section id="homeScreen" class="fade-in space-y-8">
+      <div class="text-center space-y-2">
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+          اختبر مفرداتك الإنجليزية
+        </h1>
+        <p class="text-slate-600 dark:text-slate-400 text-base sm:text-lg max-w-xl mx-auto">
+          اختر وحدة أو أكثر، واضبط إعدادات الاختبار كما تفضل، ثم ابدأ الحل مباشرة.
+        </p>
+      </div>
+
+      <!-- Unit Selection Section -->
+      <div class="bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-indigo-500/20 rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 class="text-lg font-bold text-slate-900 dark:text-white">اختر الوحدات</h2>
+          <button id="selectAllUnitsBtn" type="button"
+            class="text-sm font-bold px-3.5 py-1.5 rounded-lg bg-indigo-50 dark:bg-indigo-500/15 text-indigo-600 dark:text-indigo-300 border border-transparent dark:border-indigo-500/30 hover:bg-indigo-100 dark:hover:bg-indigo-500/25 transition">
+            تحديد الكل (48)
+          </button>
+        </div>
+
+        <div id="unitsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <!-- Unit cards rendered via JS (Unit titles kept strictly in English) -->
+        </div>
+        <p id="unitWarning" class="hidden text-sm font-bold text-rose-600 dark:text-rose-400">
+          الرجاء اختيار وحدة واحدة على الأقل لبدء الاختبار.
+        </p>
+      </div>
+
+      <!-- Quiz Settings Section -->
+      <div class="bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-indigo-500/20 rounded-2xl p-5 sm:p-6 shadow-sm space-y-5">
+        <h2 class="text-lg font-bold text-slate-900 dark:text-white">إعدادات الاختبار</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Shuffle Questions Toggle -->
+          <label class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-indigo-500/20 bg-slate-50/70 dark:bg-[#101018] cursor-pointer hover:border-indigo-300 dark:hover:border-violet-500/50 transition">
+            <div>
+              <p class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">ترتيب الأسئلة عشوائياً</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">تغيير ترتيب الأسئلة في كل محاولة</p>
+            </div>
+            <div class="relative inline-block w-11 h-6 align-middle select-none shrink-0" dir="ltr">
+              <input type="checkbox" id="shuffleQuestionsToggle" checked class="sr-only peer" />
+              <div class="w-11 h-6 bg-slate-300 dark:bg-slate-800 rounded-full peer peer-checked:bg-gradient-to-r peer-checked:from-indigo-600 peer-checked:to-violet-600 transition-colors"></div>
+              <div class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform peer-checked:translate-x-5"></div>
+            </div>
+          </label>
+
+          <!-- Shuffle Options Toggle -->
+          <label class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-indigo-500/20 bg-slate-50/70 dark:bg-[#101018] cursor-pointer hover:border-indigo-300 dark:hover:border-violet-500/50 transition">
+            <div>
+              <p class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">ترتيب الخيارات عشوائياً</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">خلط خيارات الإجابة داخل كل سؤال</p>
+            </div>
+            <div class="relative inline-block w-11 h-6 align-middle select-none shrink-0" dir="ltr">
+              <input type="checkbox" id="shuffleOptionsToggle" checked class="sr-only peer" />
+              <div class="w-11 h-6 bg-slate-300 dark:bg-slate-800 rounded-full peer peer-checked:bg-gradient-to-r peer-checked:from-indigo-600 peer-checked:to-violet-600 transition-colors"></div>
+              <div class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform peer-checked:translate-x-5"></div>
+            </div>
+          </label>
+        </div>
+
+        <!-- Grading Method Selector -->
+        <div class="space-y-2.5">
+          <p class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">طريقة التصحيح</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-indigo-600 bg-indigo-50/60 dark:bg-indigo-500/10 dark:border-violet-500" id="gradingInstantCard">
+              <input type="radio" name="gradingMode" value="instant" checked class="mt-1 accent-violet-600" />
+              <div>
+                <p class="font-bold text-slate-900 dark:text-white text-sm">التصحيح الفوري</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400">إظهار الإجابة الصحيحة فوراً بعد كل سؤال</p>
+              </div>
+            </label>
+            <label class="relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-slate-200 dark:border-indigo-500/20 dark:bg-[#101018] hover:border-slate-300 dark:hover:border-indigo-500/40" id="gradingEndCard">
+              <input type="radio" name="gradingMode" value="end" class="mt-1 accent-violet-600" />
+              <div>
+                <p class="font-bold text-slate-900 dark:text-white text-sm">التصحيح بعد الانتهاء</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400">عرض جميع النتائج والتصحيح في نهاية الاختبار</p>
+              </div>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Start Quiz Button -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+        <button id="startQuizBtn" type="button"
+          class="w-full sm:w-auto px-10 py-4 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 active:scale-[0.99] text-white font-extrabold text-lg shadow-lg shadow-violet-600/30 transition flex items-center justify-center gap-2">
+          <span>ابدأ الاختبار</span>
+          <svg class="w-5 h-5 rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 2. QUIZ SCREEN (ALL QUESTIONS VERTICALLY STACKED) ==================== -->
+    <section id="quizScreen" class="hidden fade-in space-y-6">
+      <!-- Sticky Top Performance Progress Bar -->
+      <div class="sticky top-16 z-20 bg-white/95 dark:bg-black/95 backdrop-blur py-3 border-b border-slate-200/80 dark:border-indigo-500/20 space-y-2">
+        <div class="flex items-center justify-between text-sm font-bold">
+          <span id="progressText" class="text-slate-700 dark:text-slate-200">تم حل 0 من 48 سؤال</span>
+          <span id="progressPercent" class="text-indigo-600 dark:text-violet-400">0%</span>
+        </div>
+        <div class="w-full h-3 bg-slate-200 dark:bg-[#141420] rounded-full overflow-hidden">
+          <div id="progressBar" class="h-full bg-gradient-to-r from-indigo-600 to-violet-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Vertically Stacked Questions Container -->
+      <div id="questionsListContainer" class="space-y-5">
+        <!-- All selected questions rendered vertically here -->
+      </div>
+
+      <!-- Finish & Submit Button at the Bottom -->
+      <div class="pt-4 pb-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <button id="finishBtn" type="button"
+          class="w-full sm:w-auto px-10 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-lg shadow-lg shadow-emerald-500/25 transition flex items-center justify-center gap-2">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+          <span>إنهاء الاختبار وعرض النتيجة</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 3. RESULTS SCREEN (ARABIC RTL) ==================== -->
+    <section id="resultsScreen" class="hidden fade-in space-y-6">
+      <div class="bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-indigo-500/20 rounded-2xl p-6 sm:p-8 shadow-sm text-center space-y-6">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">انتهى الاختبار!</h2>
+
+        <!-- Summary Ring -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-8">
+          <div class="relative w-36 h-36">
+            <svg class="w-full h-full" viewBox="0 0 120 120">
+              <circle class="text-slate-200 dark:text-[#161624]" stroke-width="10" stroke="currentColor" fill="transparent" r="52" cx="60" cy="60" />
+              <circle id="scoreRingCircle" class="progress-ring-circle text-indigo-600 dark:text-violet-500" stroke-width="10" stroke-linecap="round" stroke="currentColor" fill="transparent" r="52" cx="60" cy="60" />
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center">
+              <span id="scorePercentText" class="text-3xl font-extrabold text-slate-900 dark:text-white">0%</span>
+              <span class="text-xs font-bold text-slate-500 dark:text-slate-400">النتيجة</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 text-center">
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#101018] border border-slate-200 dark:border-indigo-500/20">
+              <p id="totalCountText" class="text-2xl font-extrabold text-slate-900 dark:text-white">0</p>
+              <p class="text-xs font-bold text-slate-500 dark:text-slate-400 mt-0.5">الإجمالي</p>
+            </div>
+            <div class="p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/35 border border-emerald-200 dark:border-emerald-700/60">
+              <p id="correctCountText" class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">0</p>
+              <p class="text-xs font-bold text-emerald-700 dark:text-emerald-300 mt-0.5">صحيح</p>
+            </div>
+            <div class="p-4 rounded-xl bg-rose-50 dark:bg-rose-950/35 border border-rose-200 dark:border-rose-700/60">
+              <p id="incorrectCountText" class="text-2xl font-extrabold text-rose-600 dark:text-rose-400">0</p>
+              <p class="text-xs font-bold text-rose-700 dark:text-rose-300 mt-0.5">خطأ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="retakeQuizBtn" type="button"
+            class="px-5 py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-bold transition shadow-md shadow-violet-600/25">
+            إعادة الاختبار
+          </button>
+          <button id="reviewWrongBtn" type="button"
+            class="px-5 py-3 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold transition disabled:opacity-40 disabled:cursor-not-allowed">
+            مراجعة الأخطاء فقط
+          </button>
+          <button id="backHomeBtn" type="button"
+            class="px-5 py-3 rounded-xl border border-slate-300 dark:border-indigo-500/30 bg-white dark:bg-[#101018] text-slate-700 dark:text-slate-200 font-bold hover:bg-slate-100 dark:hover:bg-[#181826] transition">
+            العودة للرئيسية
+          </button>
+        </div>
+      </div>
+
+      <!-- Detailed Review List -->
+      <div class="space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 id="reviewHeading" class="text-lg font-bold text-slate-900 dark:text-white">مراجعة الإجابات التفصيلية</h3>
+          <button id="showAllReviewBtn" type="button" class="hidden text-sm font-bold text-indigo-600 dark:text-violet-400 hover:underline">
+            عرض جميع الأسئلة
+          </button>
+        </div>
+        <div id="reviewListContainer" class="space-y-3">
+          <!-- Review items injected via JS -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // ==================== QUESTION BANK (48 QUESTIONS) ====================
+    const WORD_BANK = ["excelled", "philanthropist", "reputation", "impoverished", "prominent"];
+
+    // STRICTLY keep Unit names in English exactly as requested
+    const UNITS = [
+      { id: "unit1", name: "Unit 1 - Two is better than one", count: 11 },
+      { id: "unit2", name: "Unit 2 - Influential People", count: 19 },
+      { id: "unit3", name: "Unit 3 - What will they think of next ?", count: 14 },
+      { id: "unit5", name: "Unit 5 - Do you really need it ?", count: 4 },
+    ];
+
+    const QUESTION_BANK = [
+      // --- UNIT 1 - Two is better than one (11 MCQ) ---
+      {
+        id: 1, unit: "unit1", type: "mcq", word: "devoted",
+        meaning: "مخلص / متفانٍ",
+        explanation: "هذه الكلمة تصف الشخص الذي يكرّس وقته وجهده بإخلاص لعمل أو هدف معين، وهو تماماً ما تعنيه كلمة dedicated.",
+        question: 'What is the meaning of "devoted"?',
+        correct: "dedicated",
+        options: ["dedicated", "famous", "trusted to work well", "airplane manufacture, development, and design"]
+      },
+      {
+        id: 2, unit: "unit1", type: "mcq", word: "pioneer",
+        meaning: "رائد / مبادر",
+        explanation: "الرائد هو أول من يبدأ أسلوباً أو نشاطاً جديداً ويمهد الطريق للآخرين في مجاله.",
+        question: 'What is the meaning of "pioneer"?',
+        correct: "a person who starts or is involved in a new method or activity",
+        options: ["a person who starts or is involved in a new method or activity", "something that covers a wide range of ideas and details", "dedicated", "famous"]
+      },
+      {
+        id: 3, unit: "unit1", type: "mcq", word: "reliable",
+        meaning: "موثوق به / يُعتمد عليه",
+        explanation: "الشخص أو الشيء الموثوق هو الذي يؤدي عمله بجودة وثبات في كل مرة ويمكن الاعتماد عليه.",
+        question: 'What is the meaning of "reliable"?',
+        correct: "trusted to work well",
+        options: ["trusted to work well", "dedicated", "famous", "a person who starts or is involved in a new method or activity"]
+      },
+      {
+        id: 4, unit: "unit1", type: "mcq", word: "extensive",
+        meaning: "واسع / شامل",
+        explanation: "تُستخدم لوصف شيء يمتد ليشمل مجموعة كبيرة وواسعة من الأفكار أو التفاصيل أو المساحات.",
+        question: 'What is the meaning of "extensive"?',
+        correct: "something that covers a wide range of ideas and details",
+        options: ["something that covers a wide range of ideas and details", "trusted to work well", "famous", "airplane manufacture, development, and design"]
+      },
+      {
+        id: 5, unit: "unit1", type: "mcq", word: "legendary",
+        meaning: "أسطوري / مشهور جداً",
+        explanation: "تُطلق على الشخص أو الحدث الذي اكتسب شهرة واسعة واستثنائية بحيث يتحدث عنه الجميع.",
+        question: 'What is the meaning of "legendary"?',
+        correct: "famous",
+        options: ["famous", "dedicated", "trusted to work well", "something that covers a wide range of ideas and details"]
+      },
+      {
+        id: 6, unit: "unit1", type: "mcq", word: "aviation",
+        meaning: "الطيران / صناعة الطائرات",
+        explanation: "هذا المصطلح يرتبط مباشرة بتصميم الطائرات وتطويرها وتصنيعها وكل ما يخص عالم الطيران.",
+        question: 'What is the meaning of "aviation"?',
+        correct: "airplane manufacture, development, and design",
+        options: ["airplane manufacture, development, and design", "a person who starts or is involved in a new method or activity", "something that covers a wide range of ideas and details", "dedicated"]
+      },
+      {
+        id: 7, unit: "unit1", type: "mcq", word: "compensate",
+        meaning: "يعوّض",
+        explanation: "التعويض يعني تغطية نقطة ضعف أو نقص معين باستخدام نقطة قوة أخرى لتحقيق التوازن.",
+        question: 'What is the meaning of "compensate"?',
+        correct: "to overcome a weakness with a strength",
+        options: ["to overcome a weakness with a strength", "ways in which something lacks what it needs", "causing great fear", "extremely valuable; priceless"]
+      },
+      {
+        id: 8, unit: "unit1", type: "mcq", word: "deficiencies",
+        meaning: "نواقص / أوجه قصور",
+        explanation: "تشير إلى الجوانب التي يفتقر فيها شيء ما إلى عناصر ضرورية يحتاجها ليعمل بشكل مكتمل.",
+        question: 'What is the meaning of "deficiencies"?',
+        correct: "ways in which something lacks what it needs",
+        options: ["ways in which something lacks what it needs", "animals that live by hunting others", "causing great fear", "to overcome a weakness with a strength"]
+      },
+      {
+        id: 9, unit: "unit1", type: "mcq", word: "fearsome",
+        meaning: "مخيف / مرعب",
+        explanation: "تصف أي شيء أو مخلوق يبعث في النفوس قدراً كبيراً من الخوف والرهبة.",
+        question: 'What is the meaning of "fearsome"?',
+        correct: "causing great fear",
+        options: ["causing great fear", "extremely valuable; priceless", "animals that live by hunting others", "ways in which something lacks what it needs"]
+      },
+      {
+        id: 10, unit: "unit1", type: "mcq", word: "invaluable",
+        meaning: "لا يُقدّر بثمن / قيّم للغاية",
+        explanation: "البادئة in- هنا لا تعني النفي، بل تعني أن القيمة عالية جداً لدرجة يصعب تسعيرها أو الاستغناء عنها.",
+        question: 'What is the meaning of "invaluable"?',
+        correct: "extremely valuable; priceless",
+        options: ["extremely valuable; priceless", "to overcome a weakness with a strength", "causing great fear", "animals that live by hunting others"]
+      },
+      {
+        id: 11, unit: "unit1", type: "mcq", word: "predators",
+        meaning: "حيوانات مفترسة",
+        explanation: "المفترسات هي الكائنات التي تعتمد في بقائها وغذائها على اصطياد حيوانات أخرى.",
+        question: 'What is the meaning of "predators"?',
+        correct: "animals that live by hunting others",
+        options: ["animals that live by hunting others", "ways in which something lacks what it needs", "causing great fear", "extremely valuable; priceless"]
+      },
+
+      // --- UNIT 2 - Influential People (5 Fill-in-the-blank + 14 MCQ = 19) ---
+      {
+        id: 12, unit: "unit2", type: "fill", word: "excelled",
+        meaning: "برع / تفوّق",
+        explanation: "الجملة تصف تفوق إريك في الدراسة وفي الرياضة أيضاً، والفعل المناسب لوصف التفوق في مجال معين هو excelled.",
+        question: 'Complete the sentence: "Not only was Eric an excellent student in high school, but he _______ in sports as well."',
+        correct: "excelled"
+      },
+      {
+        id: 13, unit: "unit2", type: "fill", word: "reputation",
+        meaning: "سمعة / صيت",
+        explanation: "الحديث عن كون الطبيب معروفاً بين الناس بأنه من أعظم جراحي الأعصاب يتطلب كلمة تعبر عن السمعة والصيت وهي reputation.",
+        question: 'Complete the sentence: "He has a _______ for being one of the greatest doctors in the field of neurosurgery."',
+        correct: "reputation"
+      },
+      {
+        id: 14, unit: "unit2", type: "fill", word: "prominent",
+        meaning: "بارز / مرموق",
+        explanation: "بما أن المجلات تقتبس أقواله باستمرار، فهذا يدل على أنه اقتصادي بارز ومعروف في مجاله، والكلمة المناسبة هي prominent.",
+        question: 'Complete the sentence: "My professor is a _______ economist who is often quoted in magazines."',
+        correct: "prominent"
+      },
+      {
+        id: 15, unit: "unit2", type: "fill", word: "impoverished",
+        meaning: "فقير / معدم",
+        explanation: "الجمعية الخيرية تجمع التبرعات لبناء مدارس في المناطق التي تعاني من الفقر ونقص الموارد، ولذلك نستخدم impoverished.",
+        question: 'Complete the sentence: "The charity I donate to helps to build schools in _______ areas."',
+        correct: "impoverished"
+      },
+      {
+        id: 16, unit: "unit2", type: "fill", word: "philanthropist",
+        meaning: "فاعل خير / محب للإنسانية",
+        explanation: "التبرع بملايين الدولارات للجمعيات الخيرية كل عام هو وصف دقيق للشخص المحب للخير والداعم للمجتمع، أي philanthropist.",
+        question: 'Complete the sentence: "Businessman and _______ Sulaiman Al-Rajhi gives millions of dollars to charities each year."',
+        correct: "philanthropist"
+      },
+      {
+        id: 17, unit: "unit2", type: "mcq", word: "cash",
+        meaning: "نقود / مال سائل",
+        explanation: "تُستخدم هذه الكلمة في الحديث اليومي للإشارة المباشرة إلى المال أو النقود الورقية والمعدنية.",
+        question: 'What does "cash" mean?',
+        correct: "money",
+        options: ["money", "not annoyed or bothered by", "greatly annoy or irritate", "to reserve something, usually money, for a future need"]
+      },
+      {
+        id: 18, unit: "unit2", type: "mcq", word: "go (around) in circles",
+        meaning: "يدور في حلقة مفرغة",
+        explanation: "تُقال عندما يفكر الشخص في الاحتمالات نفسها مراراً وتكراراً دون الوصول إلى قرار أو نتيجة واضحة.",
+        question: 'What does "go (around) in circles" mean?',
+        correct: "to think through many possibilities over and over without coming to a decision",
+        options: ["to think through many possibilities over and over without coming to a decision", "to decide not to do something because you are too scared or nervous", "greatly annoy or irritate", "to reserve something, usually money, for a future need"]
+      },
+      {
+        id: 19, unit: "unit2", type: "mcq", word: "drive someone crazy",
+        meaning: "يزعج شخصاً بشدة / يخرجه عن طوره",
+        explanation: "هذا التعبير المجازي يُستخدم لوصف تصرف يسبب ضيقاً أو إزعاجاً شديداً جداً لشخص ما.",
+        question: 'What does "drive someone crazy" mean?',
+        correct: "greatly annoy or irritate",
+        options: ["greatly annoy or irritate", "not annoyed or bothered by", "to decide not to do something because you are too scared or nervous", "money"]
+      },
+      {
+        id: 20, unit: "unit2", type: "mcq", word: "get cold feet",
+        meaning: "يتراجع بسبب الخوف أو التوتر",
+        explanation: "يصف حالة الشخص الذي يغيّر رأيه ويتراجع عن تنفيذ أمر خطط له بسبب الخوف أو القلق المفاجئ.",
+        question: 'What does "get cold feet" mean?',
+        correct: "to decide not to do something because you are too scared or nervous",
+        options: ["to decide not to do something because you are too scared or nervous", "to think through many possibilities over and over without coming to a decision", "greatly annoy or irritate", "not annoyed or bothered by"]
+      },
+      {
+        id: 21, unit: "unit2", type: "mcq", word: "don't mind",
+        meaning: "لا يمانع / لا يتضايق",
+        explanation: "يُعبّر هذا التركيب عن عدم وجود أي انزعاج أو ممانعة تجاه فعل أو موقف معين.",
+        question: 'What does "don\'t mind" mean?',
+        correct: "not annoyed or bothered by",
+        options: ["not annoyed or bothered by", "greatly annoy or irritate", "money", "to decide not to do something because you are too scared or nervous"]
+      },
+      {
+        id: 22, unit: "unit2", type: "mcq", word: "put (something) aside for a rainy day",
+        meaning: "يدّخر لوقت الحاجة",
+        explanation: "معناه حفظ شيء — وغالباً المال — جانباً تحسباً لأي ظرف طارئ أو حاجة مستقبلية.",
+        question: 'What does "put (something) aside for a rainy day" mean?',
+        correct: "to reserve something, usually money, for a future need",
+        options: ["to reserve something, usually money, for a future need", "to think through many possibilities over and over without coming to a decision", "money", "not annoyed or bothered by"]
+      },
+      {
+        id: 23, unit: "unit2", type: "mcq", word: "renowned",
+        meaning: "ذائع الصيت / مشهور ومحترم",
+        explanation: "تُطلق على الشخص أو الشيء الذي يتمتع بشهرة واسعة مصحوبة بالاحترام والإعجاب من الناس.",
+        question: 'What is the meaning of "renowned"?',
+        correct: "known, respected and admired",
+        options: ["known, respected and admired", "to put into practice, to make changes", "an obstacle, a problem or difficulty", "strong disagreement or argument"]
+      },
+      {
+        id: 24, unit: "unit2", type: "mcq", word: "comply with",
+        meaning: "يمتثل لـ / يلتزم بـ",
+        explanation: "تعني اتباع القوانين أو التعليمات والاتفاق معها والالتزام بتنفيذها دون مخالفة.",
+        question: 'What is the meaning of "comply with"?',
+        correct: "be in accordance/agreement with, obey",
+        options: ["be in accordance/agreement with, obey", "things of value that are owned by a person, or organization", "to put into practice, to make changes", "strong disagreement or argument"]
+      },
+      {
+        id: 25, unit: "unit2", type: "mcq", word: "hurdle",
+        meaning: "عائق / عقبة / حاجز",
+        explanation: "يُشبه الحاجز الذي يعترض الطريق، ويُستخدم مجازياً لوصف أي مشكلة أو صعوبة تحتاج لتجاوز.",
+        question: 'What is the meaning of "hurdle"?',
+        correct: "an obstacle, a problem or difficulty",
+        options: ["an obstacle, a problem or difficulty", "known, respected and admired", "strong disagreement or argument", "the person or people that establish an organization or company"]
+      },
+      {
+        id: 26, unit: "unit2", type: "mcq", word: "implement",
+        meaning: "ينفّذ / يطبّق",
+        explanation: "تعني تحويل خطة أو قرار أو فكرة إلى واقع عملي ملموس وإحداث تغييرات فعلية.",
+        question: 'What is the meaning of "implement"?',
+        correct: "to put into practice, to make changes",
+        options: ["to put into practice, to make changes", "be in accordance/agreement with, obey", "amount of money that is given as income to an organization, group, charity, project", "an obstacle, a problem or difficulty"]
+      },
+      {
+        id: 27, unit: "unit2", type: "mcq", word: "founder",
+        meaning: "مؤسس",
+        explanation: "هو الشخص أو مجموعة الأشخاص الذين أنشؤوا شركة أو مؤسسة أو منظمة منذ بدايتها.",
+        question: 'What is the meaning of "founder"?',
+        correct: "the person or people that establish an organization or company",
+        options: ["the person or people that establish an organization or company", "things of value that are owned by a person, or organization", "known, respected and admired", "amount of money that is given as income to an organization, group, charity, project"]
+      },
+      {
+        id: 28, unit: "unit2", type: "mcq", word: "endowment",
+        meaning: "وقف / تمويل مالي",
+        explanation: "يشير إلى مبلغ مالي يُمنح كدخل مستمر لدعم مؤسسة أو جمعية خيرية أو مشروع تعليمي.",
+        question: 'What is the meaning of "endowment"?',
+        correct: "amount of money that is given as income to an organization, group, charity, project",
+        options: ["amount of money that is given as income to an organization, group, charity, project", "things of value that are owned by a person, or organization", "strong disagreement or argument", "be in accordance/agreement with, obey"]
+      },
+      {
+        id: 29, unit: "unit2", type: "mcq", word: "dispute",
+        meaning: "نزاع / خلاف / جدال",
+        explanation: "يصف حالة عدم اتفاق قوية أو جدالاً حاداً بين طرفين حول موضوع أو حق معين.",
+        question: 'What is the meaning of "dispute"?',
+        correct: "strong disagreement or argument",
+        options: ["strong disagreement or argument", "an obstacle, a problem or difficulty", "be in accordance/agreement with, obey", "to put into practice, to make changes"]
+      },
+      {
+        id: 30, unit: "unit2", type: "mcq", word: "assets",
+        meaning: "أصول / ممتلكات ذات قيمة",
+        explanation: "تُطلق في المال والأعمال على كل ما يملكه الفرد أو المنظمة من أشياء وممتلكات لها قيمة مادية.",
+        question: 'What is the meaning of "assets"?',
+        correct: "things of value that are owned by a person, or organization",
+        options: ["things of value that are owned by a person, or organization", "amount of money that is given as income to an organization, group, charity, project", "the person or people that establish an organization or company", "known, respected and admired"]
+      },
+
+      // --- UNIT 3 - What will they think of next ? (14 MCQ) ---
+      {
+        id: 31, unit: "unit3", type: "mcq", word: "circuits",
+        meaning: "دوائر كهربائية",
+        explanation: "تُشير في الإلكترونيات إلى المسارات المغلقة التي يسري من خلالها التيار الكهربائي لتشغيل الأجهزة.",
+        question: 'What is the meaning of "circuits"?',
+        correct: "paths for electrical currents",
+        options: ["paths for electrical currents", "extend across", "covering a wide range or area", "position in an ordered group"]
+      },
+      {
+        id: 32, unit: "unit3", type: "mcq", word: "condensed",
+        meaning: "مختصر / مُكثّف / ملخّص",
+        explanation: "تعني تقليص حجم نص أو معلومات مع الاحتفاظ بالمعنى الأساسي، أي shortened.",
+        question: 'What is the meaning of "condensed"?',
+        correct: "shortened",
+        options: ["shortened", "decided", "extend across", "covering a wide range or area"]
+      },
+      {
+        id: 33, unit: "unit3", type: "mcq", word: "determined",
+        meaning: "عازم / مصمم / قرّر",
+        explanation: "تدل على اتخاذ قرار حازم أو العزم على تحقيق أمر ما دون تردد.",
+        question: 'What is the meaning of "determined"?',
+        correct: "decided",
+        options: ["decided", "shortened", "position in an ordered group", "paths for electrical currents"]
+      },
+      {
+        id: 34, unit: "unit3", type: "mcq", word: "extensively",
+        meaning: "على نطاق واسع / بشكل موسّع",
+        explanation: "تُستخدم عندما يمتد عمل أو تأثير أو دراسة ليغطي مساحة واسعة أو نطاقاً كبيراً.",
+        question: 'What is the meaning of "extensively"?',
+        correct: "covering a wide range or area",
+        options: ["covering a wide range or area", "extend across", "shortened", "decided"]
+      },
+      {
+        id: 35, unit: "unit3", type: "mcq", word: "rank",
+        meaning: "رتبة / منصب / تصنيف",
+        explanation: "تعبر عن موقع الشخص أو الشيء وترتيبه داخل مجموعة أو تسلسل منظم.",
+        question: 'What is the meaning of "rank"?',
+        correct: "position in an ordered group",
+        options: ["position in an ordered group", "paths for electrical currents", "covering a wide range or area", "shortened"]
+      },
+      {
+        id: 36, unit: "unit3", type: "mcq", word: "span",
+        meaning: "يمتد عبر / يغطي مدة أو مسافة",
+        explanation: "يصف الامتداد الزمني أو المكاني الذي يصل بين نقطتين أو يغطي مساحة كاملة.",
+        question: 'What is the meaning of "span"?',
+        correct: "extend across",
+        options: ["extend across", "decided", "position in an ordered group", "paths for electrical currents"]
+      },
+      {
+        id: 37, unit: "unit3", type: "mcq", word: "chain",
+        meaning: "سلسلة (متاجر أو شركات)",
+        explanation: "في عالم التجارة تشير إلى مجموعة من المتاجر أو الفروع التي تمتلكها الشركة نفسها.",
+        question: 'What is the meaning of "chain"?',
+        correct: "a group of businesses owned by the same company",
+        options: ["a group of businesses owned by the same company", "a path in space followed by a planet, moon, or spacecraft", "producing a lot of money", "frequent or usual"]
+      },
+      {
+        id: 38, unit: "unit3", type: "mcq", word: "commonplace",
+        meaning: "شائع / مألوف / عادي",
+        explanation: "تصف الشيء الذي يتكرر حدوثه بكثرة حتى يصبح مألوفاً ومعتاداً لدى الجميع.",
+        question: 'What is the meaning of "commonplace"?',
+        correct: "frequent or usual",
+        options: ["frequent or usual", "extremely difficult", "given an approximate cost", "expensive"]
+      },
+      {
+        id: 39, unit: "unit3", type: "mcq", word: "estimated",
+        meaning: "مُقدَّر (بقيمة تقريبية)",
+        explanation: "تعني تحديد تكلفة أو رقم تقريبي بناءً على الحسابات قبل معرفة الرقم النهائي الدقيق.",
+        question: 'What is the meaning of "estimated"?',
+        correct: "given an approximate cost",
+        options: ["given an approximate cost", "producing a lot of money", "imitate", "expensive"]
+      },
+      {
+        id: 40, unit: "unit3", type: "mcq", word: "lucrative",
+        meaning: "مربح / مُدرّ للمال",
+        explanation: "تُستخدم لوصف عمل أو مشروع يحقق أرباحاً مالية كبيرة ومجزية.",
+        question: 'What is the meaning of "lucrative"?',
+        correct: "producing a lot of money",
+        options: ["producing a lot of money", "expensive", "a group of businesses owned by the same company", "frequent or usual"]
+      },
+      {
+        id: 41, unit: "unit3", type: "mcq", word: "orbit",
+        meaning: "مدار",
+        explanation: "هو المسار المنحني في الفضاء الذي يسير فيه كوكب أو قمر أو مركبة فضائية حول جرم آخر.",
+        question: 'What is the meaning of "orbit"?',
+        correct: "a path in space followed by a planet, moon, or spacecraft",
+        options: ["a path in space followed by a planet, moon, or spacecraft", "extremely difficult", "imitate", "a group of businesses owned by the same company"]
+      },
+      {
+        id: 42, unit: "unit3", type: "mcq", word: "rigorous",
+        meaning: "صارم / دقيق / شديد الصعوبة",
+        explanation: "يصف تدريباً أو نظاماً أو اختباراً يتسم بالصرامة الشديدة والصعوبة العالية.",
+        question: 'What is the meaning of "rigorous"?',
+        correct: "extremely difficult",
+        options: ["extremely difficult", "expensive", "given an approximate cost", "frequent or usual"]
+      },
+      {
+        id: 43, unit: "unit3", type: "mcq", word: "simulate",
+        meaning: "يحاكي / يقلّد",
+        explanation: "تعني تمثيل أو تقليد موقف حقيقي أو تجربة واقعية باستخدام نموذج أو برنامج تدريبي.",
+        question: 'What is the meaning of "simulate"?',
+        correct: "imitate",
+        options: ["imitate", "a path in space followed by a planet, moon, or spacecraft", "producing a lot of money", "extremely difficult"]
+      },
+      {
+        id: 44, unit: "unit3", type: "mcq", word: "steep",
+        meaning: "باهظ الثمن / مرتفع جداً",
+        explanation: "عند استخدامها مع الأسعار فإنها تعني أن السعر مرتفع جداً ومكلف، أي expensive.",
+        question: 'What is the meaning of "steep"?',
+        correct: "expensive",
+        options: ["expensive", "given an approximate cost", "extremely difficult", "imitate"]
+      },
+
+      // --- UNIT 5 - Do you really need it ? (4 MCQ) ---
+      {
+        id: 45, unit: "unit5", type: "mcq", word: "broke",
+        meaning: "مُفلس / بدون نقود",
+        explanation: "تُستخدم في اللغة اليومية للتعبير عن نفاد جميع الأموال وعدم توفر أي نقود للإنفاق.",
+        question: 'What does "broke" mean?',
+        correct: "out of money",
+        options: ["out of money", "waste money", "spend up to the limit", "leave quickly"]
+      },
+      {
+        id: 46, unit: "unit5", type: "mcq", word: "blow",
+        meaning: "يبذّر المال / يهدره",
+        explanation: "هذا الاستخدام العامي يعني صرف المال بسرعة وتهور على أشياء غير ضرورية.",
+        question: 'What does "blow" mean?',
+        correct: "waste money",
+        options: ["waste money", "out of money", "spend up to the limit", "leave quickly"]
+      },
+      {
+        id: 47, unit: "unit5", type: "mcq", word: "max out",
+        meaning: "يستنفد الحد الأقصى (للبطاقة)",
+        explanation: "يعني الإنفاق حتى الوصول إلى السقف أو الحد الأقصى المسموح به في البطاقة الائتمانية أو الحساب.",
+        question: 'What does "max out" mean?',
+        correct: "spend up to the limit",
+        options: ["spend up to the limit", "out of money", "waste money", "leave quickly"]
+      },
+      {
+        id: 48, unit: "unit5", type: "mcq", word: "beat it",
+        meaning: "يغادر بسرعة / ينصرف",
+        explanation: "تعبير غير رسمي يُقال لحث شخص ما على المغادرة والانصراف من المكان فوراً.",
+        question: 'What does "beat it" mean?',
+        correct: "leave quickly",
+        options: ["leave quickly", "out of money", "waste money", "spend up to the limit"]
+      },
+    ];
+
+    // ==================== STATE ====================
+    let selectedUnits = new Set(UNITS.map(u => u.id));
+    let activeQuestions = [];
+    let userAnswers = {}; // key: question index, value: string answer
+    let checkedFill = {}; // key: question index, value: boolean (for instant feedback)
+    let gradingMode = "instant"; // 'instant' | 'end'
+    let shuffleQuestions = true;
+    let shuffleOptions = true;
+
+    // ==================== DOM REFERENCES ====================
+    const homeScreen = document.getElementById("homeScreen");
+    const quizScreen = document.getElementById("quizScreen");
+    const resultsScreen = document.getElementById("resultsScreen");
+
+    const unitsGrid = document.getElementById("unitsGrid");
+    const selectAllUnitsBtn = document.getElementById("selectAllUnitsBtn");
+    const unitWarning = document.getElementById("unitWarning");
+
+    const shuffleQuestionsToggle = document.getElementById("shuffleQuestionsToggle");
+    const shuffleOptionsToggle = document.getElementById("shuffleOptionsToggle");
+    const gradingInstantCard = document.getElementById("gradingInstantCard");
+    const gradingEndCard = document.getElementById("gradingEndCard");
+
+    const startQuizBtn = document.getElementById("startQuizBtn");
+    const headerHomeBtn = document.getElementById("headerHomeBtn");
+    const themeToggle = document.getElementById("themeToggle");
+
+    const progressText = document.getElementById("progressText");
+    const progressPercent = document.getElementById("progressPercent");
+    const progressBar = document.getElementById("progressBar");
+    const questionsListContainer = document.getElementById("questionsListContainer");
+    const finishBtn = document.getElementById("finishBtn");
+
+    const scoreRingCircle = document.getElementById("scoreRingCircle");
+    const scorePercentText = document.getElementById("scorePercentText");
+    const totalCountText = document.getElementById("totalCountText");
+    const correctCountText = document.getElementById("correctCountText");
+    const incorrectCountText = document.getElementById("incorrectCountText");
+
+    const retakeQuizBtn = document.getElementById("retakeQuizBtn");
+    const reviewWrongBtn = document.getElementById("reviewWrongBtn");
+    const backHomeBtn = document.getElementById("backHomeBtn");
+    const reviewHeading = document.getElementById("reviewHeading");
+    const showAllReviewBtn = document.getElementById("showAllReviewBtn");
+    const reviewListContainer = document.getElementById("reviewListContainer");
+
+    // ==================== THEME INITIALIZATION ====================
+    function initTheme() {
+      const saved = localStorage.getItem("vocabQuizTheme");
+      if (saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark");
+      } else {
+        document.documentElement.classList.remove("dark");
+      }
+    }
+
+    themeToggle.addEventListener("click", () => {
+      const isDark = document.documentElement.classList.toggle("dark");
+      localStorage.setItem("vocabQuizTheme", isDark ? "dark" : "light");
+    });
+
+    // ==================== UTILITIES ====================
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function normalizeText(str) {
+      return (str || "").trim().toLowerCase();
+    }
+
+    function isAnswerCorrect(q, userAnswer) {
+      if (!userAnswer) return false;
+      return normalizeText(userAnswer) === normalizeText(q.correct);
+    }
+
+    function showScreen(screen) {
+      homeScreen.classList.add("hidden");
+      quizScreen.classList.add("hidden");
+      resultsScreen.classList.add("hidden");
+      screen.classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function updateProgressBar() {
+      const total = activeQuestions.length;
+      const answeredCount = activeQuestions.reduce((acc, q, idx) => {
+        const val = (userAnswers[idx] || "").trim();
+        return acc + (val !== "" ? 1 : 0);
+      }, 0);
+      const pct = total > 0 ? Math.round((answeredCount / total) * 100) : 0;
+      progressText.textContent = `تم حل ${answeredCount} من ${total} سؤال`;
+      progressPercent.textContent = `${pct}%`;
+      progressBar.style.width = `${pct}%`;
+    }
+
+    // ==================== HOME SCREEN LOGIC ====================
+    function renderUnitCards() {
+      unitsGrid.innerHTML = "";
+      UNITS.forEach(unit => {
+        const isSelected = selectedUnits.has(unit.id);
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = `text-right p-4 rounded-xl border-2 transition flex items-start justify-between gap-3 ${
+          isSelected
+            ? "border-indigo-600 bg-indigo-50/70 dark:bg-indigo-500/10 dark:border-violet-500"
+            : "border-slate-200 dark:border-indigo-500/20 bg-slate-50/60 dark:bg-[#101018] hover:border-slate-300 dark:hover:border-indigo-500/40"
+        }`;
+        card.innerHTML = `
+          <div>
+            <p class="font-en font-bold text-slate-900 dark:text-white text-base" dir="ltr">${unit.name}</p>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">${unit.count} سؤال</p>
+          </div>
+          <div class="w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0 mt-0.5 ${
+            isSelected
+              ? "bg-gradient-to-br from-indigo-600 to-violet-600 border-violet-500 text-white"
+              : "border-slate-300 dark:border-indigo-500/40"
+          }">
+            ${isSelected ? `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>` : ""}
+          </div>
+        `;
+        card.addEventListener("click", () => {
+          if (selectedUnits.has(unit.id)) {
+            selectedUnits.delete(unit.id);
+          } else {
+            selectedUnits.add(unit.id);
+          }
+          unitWarning.classList.add("hidden");
+          updateSelectAllBtn();
+          renderUnitCards();
+        });
+        unitsGrid.appendChild(card);
+      });
+    }
+
+    function updateSelectAllBtn() {
+      const allSelected = selectedUnits.size === UNITS.length;
+      selectAllUnitsBtn.textContent = allSelected ? "إلغاء التحديد" : "تحديد الكل (48)";
+    }
+
+    selectAllUnitsBtn.addEventListener("click", () => {
+      if (selectedUnits.size === UNITS.length) {
+        selectedUnits.clear();
+      } else {
+        UNITS.forEach(u => selectedUnits.add(u.id));
+      }
+      unitWarning.classList.add("hidden");
+      updateSelectAllBtn();
+      renderUnitCards();
+    });
+
+    document.querySelectorAll('input[name="gradingMode"]').forEach(radio => {
+      radio.addEventListener("change", (e) => {
+        gradingMode = e.target.value;
+        if (gradingMode === "instant") {
+          gradingInstantCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-indigo-600 bg-indigo-50/60 dark:bg-indigo-500/10 dark:border-violet-500";
+          gradingEndCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-slate-200 dark:border-indigo-500/20 dark:bg-[#101018] hover:border-slate-300 dark:hover:border-indigo-500/40";
+        } else {
+          gradingEndCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-indigo-600 bg-indigo-50/60 dark:bg-indigo-500/10 dark:border-violet-500";
+          gradingInstantCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-slate-200 dark:border-indigo-500/20 dark:bg-[#101018] hover:border-slate-300 dark:hover:border-indigo-500/40";
+        }
+      });
+    });
+
+    // ==================== QUIZ START & RENDER (ALL STACKED) ====================
+    function buildFeedbackHTML(q, answer) {
+      const correct = isAnswerCorrect(q, answer);
+      if (correct) {
+        return `
+          <div class="rounded-xl p-4 text-sm space-y-2 bg-emerald-50 dark:bg-emerald-950/35 border border-emerald-200 dark:border-emerald-700/60 text-emerald-900 dark:text-emerald-100" dir="rtl">
+            <div class="flex items-center gap-2 font-extrabold text-emerald-800 dark:text-emerald-300">
+              <svg class="w-5 h-5 shrink-0 text-emerald-600 dark:text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>إجابتك صحيحة أحسنت</span>
+            </div>
+            <p class="leading-relaxed font-medium text-emerald-900/90 dark:text-emerald-100/90">${q.explanation}</p>
+            <p class="text-xs sm:text-sm font-bold text-emerald-800 dark:text-emerald-300 pt-1.5 border-t border-emerald-200/70 dark:border-emerald-800/70">
+              معنى كلمة <span class="font-en font-extrabold inline-block" dir="ltr">${q.word}</span>: ${q.meaning}
+            </p>
+          </div>
+        `;
+      }
+      const label = q.type === "fill" ? "الكلمة الصحيحة هي:" : "الإجابة الصحيحة هي:";
+      return `
+        <div class="rounded-xl p-4 text-sm space-y-2 bg-rose-50 dark:bg-rose-950/35 border border-rose-200 dark:border-rose-700/60 text-rose-900 dark:text-rose-100" dir="rtl">
+          <div class="flex items-start gap-2 font-extrabold text-rose-800 dark:text-rose-300">
+            <svg class="w-5 h-5 shrink-0 text-rose-600 dark:text-rose-400 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+            <span>إجابة خاطئة! ${label} <span class="font-en underline font-extrabold inline-block" dir="ltr">${q.correct}</span></span>
+          </div>
+          <p class="leading-relaxed font-medium text-rose-900/90 dark:text-rose-100/90">${q.explanation}</p>
+          <p class="text-xs sm:text-sm font-bold text-rose-800 dark:text-rose-300 pt-1.5 border-t border-rose-200/70 dark:border-rose-800/70">
+            معنى كلمة <span class="font-en font-extrabold inline-block" dir="ltr">${q.word}</span>: ${q.meaning}
+          </p>
+        </div>
+      `;
+    }
+
+    function renderSingleQuestionCard(idx) {
+      const q = activeQuestions[idx];
+      const savedAnswer = userAnswers[idx] || "";
+      const card = document.createElement("div");
+      card.id = `question-card-${idx}`;
+      card.className = "bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-indigo-500/20 rounded-2xl p-5 sm:p-7 shadow-sm space-y-5";
+
+      // Question Number + Prompt (English LTR, NO timer, NO unit label)
+      const headerDiv = document.createElement("div");
+      headerDiv.className = "flex items-start gap-3";
+      headerDiv.setAttribute("dir", "ltr");
+      headerDiv.innerHTML = `
+        <span class="font-en shrink-0 w-8 h-8 rounded-lg bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-violet-300 border border-indigo-100 dark:border-indigo-500/30 font-bold text-sm flex items-center justify-center mt-0.5">
+          ${idx + 1}
+        </span>
+        <h3 class="font-en text-lg sm:text-xl font-bold leading-snug text-slate-900 dark:text-white flex-1">
+          ${q.question}
+        </h3>
+      `;
+      card.appendChild(headerDiv);
+
+      if (q.type === "mcq") {
+        const optionsDiv = document.createElement("div");
+        optionsDiv.className = "grid grid-cols-1 gap-2.5";
+        optionsDiv.setAttribute("dir", "ltr");
+
+        const answered = savedAnswer !== "";
+
+        q.renderedOptions.forEach(opt => {
+          const isSelected = savedAnswer === opt;
+          const isCorrectOpt = opt === q.correct;
+
+          let btnClass = "font-en w-full text-left p-3.5 sm:p-4 rounded-xl border-2 font-medium text-sm sm:text-base transition flex items-center justify-between gap-3 ";
+
+          if (gradingMode === "instant" && answered) {
+            if (isCorrectOpt) {
+              btnClass += "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/35 text-emerald-900 dark:text-emerald-200";
+            } else if (isSelected && !isCorrectOpt) {
+              btnClass += "border-rose-500 bg-rose-50 dark:bg-rose-950/35 text-rose-900 dark:text-rose-200";
+            } else {
+              btnClass += "border-slate-200 dark:border-indigo-500/10 bg-white dark:bg-[#0e0e15] text-slate-500 dark:text-slate-400 opacity-65";
+            }
+          } else {
+            if (isSelected) {
+              btnClass += "border-indigo-600 bg-indigo-50 dark:bg-indigo-500/15 dark:border-violet-500 text-indigo-900 dark:text-white";
+            } else {
+              btnClass += "border-slate-200 dark:border-indigo-500/20 bg-slate-50/60 dark:bg-[#101018] text-slate-800 dark:text-slate-200 hover:border-indigo-300 dark:hover:border-violet-500/60 hover:bg-indigo-50/40 dark:hover:bg-indigo-500/10";
+            }
+          }
+
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = btnClass;
+          btn.innerHTML = `<span>${opt}</span>`;
+          btn.addEventListener("click", () => {
+            if (gradingMode === "instant" && userAnswers[idx]) return;
+            userAnswers[idx] = opt;
+            replaceQuestionCard(idx);
+            updateProgressBar();
+          });
+          optionsDiv.appendChild(btn);
+        });
+
+        card.appendChild(optionsDiv);
+
+        if (gradingMode === "instant" && answered) {
+          const fb = document.createElement("div");
+          fb.innerHTML = buildFeedbackHTML(q, savedAnswer);
+          card.appendChild(fb);
+        }
+      } else {
+        // Fill-in-the-blank
+        const fillWrap = document.createElement("div");
+        fillWrap.className = "space-y-4";
+
+        const isChecked = !!checkedFill[idx];
+
+        // Word bank
+        const bankWrap = document.createElement("div");
+        bankWrap.className = "space-y-2";
+        bankWrap.innerHTML = `<p class="text-xs font-bold text-slate-500 dark:text-slate-400">بنك الكلمات (اختر كلمة أو اكتب الإجابة بالأسفل):</p>`;
+        const pillsDiv = document.createElement("div");
+        pillsDiv.className = "flex flex-wrap gap-2";
+        pillsDiv.setAttribute("dir", "ltr");
+
+        WORD_BANK.forEach(word => {
+          const isSelected = normalizeText(savedAnswer) === normalizeText(word);
+          const pill = document.createElement("button");
+          pill.type = "button";
+          pill.className = `font-en px-3.5 py-1.5 rounded-lg text-sm font-semibold border transition ${
+            isSelected
+              ? "bg-indigo-600 text-white border-indigo-600"
+              : "bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-indigo-400"
+          } ${gradingMode === "instant" && isChecked ? "cursor-not-allowed opacity-70" : ""}`;
+          pill.textContent = word;
+          pill.addEventListener("click", () => {
+            if (gradingMode === "instant" && checkedFill[idx]) return;
+            userAnswers[idx] = word;
+            replaceQuestionCard(idx);
+            updateProgressBar();
+          });
+          pillsDiv.appendChild(pill);
+        });
+        bankWrap.appendChild(pillsDiv);
+        fillWrap.appendChild(bankWrap);
+
+        // Input row
+        const inputRow = document.createElement("div");
+        inputRow.className = "flex flex-col sm:flex-row gap-3";
+        inputRow.setAttribute("dir", "ltr");
+
+        const input = document.createElement("input");
+        input.type = "text";
+        input.autocomplete = "off";
+        input.placeholder = "Type your answer here...";
+        input.value = savedAnswer;
+        input.disabled = gradingMode === "instant" && isChecked;
+        input.className = "font-en flex-1 px-4 py-3 rounded-xl border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-base focus:outline-none focus:border-indigo-500 dark:focus:border-indigo-400 transition";
+
+        input.addEventListener("input", () => {
+          userAnswers[idx] = input.value;
+          updateProgressBar();
+        });
+
+        inputRow.appendChild(input);
+
+        if (gradingMode === "instant") {
+          const checkBtn = document.createElement("button");
+          checkBtn.type = "button";
+          checkBtn.textContent = "تحقق من الإجابة";
+          checkBtn.disabled = isChecked;
+          checkBtn.className = `px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold transition shrink-0 ${
+            isChecked ? "opacity-50 cursor-not-allowed" : ""
+          }`;
+          checkBtn.addEventListener("click", () => {
+            const val = input.value.trim();
+            userAnswers[idx] = val;
+            if (!val) {
+              input.focus();
+              return;
+            }
+            checkedFill[idx] = true;
+            replaceQuestionCard(idx);
+            updateProgressBar();
+          });
+          input.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" && !checkedFill[idx]) {
+              checkBtn.click();
+            }
+          });
+          inputRow.appendChild(checkBtn);
+        }
+
+        fillWrap.appendChild(inputRow);
+        card.appendChild(fillWrap);
+
+        if (gradingMode === "instant" && isChecked) {
+          const fb = document.createElement("div");
+          fb.innerHTML = buildFeedbackHTML(q, savedAnswer);
+          card.appendChild(fb);
+        }
+      }
+
+      return card;
+    }
+
+    function replaceQuestionCard(idx) {
+      const oldCard = document.getElementById(`question-card-${idx}`);
+      if (!oldCard) return;
+      const newCard = renderSingleQuestionCard(idx);
+      oldCard.replaceWith(newCard);
+    }
+
+    function renderAllQuestions() {
+      questionsListContainer.innerHTML = "";
+      activeQuestions.forEach((_, idx) => {
+        questionsListContainer.appendChild(renderSingleQuestionCard(idx));
+      });
+      updateProgressBar();
+    }
+
+    function startQuiz() {
+      if (selectedUnits.size === 0) {
+        unitWarning.classList.remove("hidden");
+        return;
+      }
+
+      shuffleQuestions = shuffleQuestionsToggle.checked;
+      shuffleOptions = shuffleOptionsToggle.checked;
+
+      let pool = QUESTION_BANK.filter(q => selectedUnits.has(q.unit)).map(q => {
+        if (q.type === "mcq") {
+          return {
+            ...q,
+            renderedOptions: shuffleOptions ? shuffleArray(q.options) : [...q.options]
+          };
+        }
+        return { ...q };
+      });
+
+      activeQuestions = shuffleQuestions ? shuffleArray(pool) : pool;
+      userAnswers = {};
+      checkedFill = {};
+
+      showScreen(quizScreen);
+      renderAllQuestions();
+    }
+
+    finishBtn.addEventListener("click", showResults);
+
+    // ==================== RESULTS SCREEN LOGIC ====================
+    function showResults() {
+      const total = activeQuestions.length;
+      let correct = 0;
+
+      activeQuestions.forEach((q, idx) => {
+        if (isAnswerCorrect(q, userAnswers[idx])) {
+          correct++;
+        }
+      });
+
+      const incorrect = total - correct;
+      const percent = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+      totalCountText.textContent = total;
+      correctCountText.textContent = correct;
+      incorrectCountText.textContent = incorrect;
+      scorePercentText.textContent = `${percent}%`;
+
+      const radius = 52;
+      const circumference = 2 * Math.PI * radius;
+      scoreRingCircle.style.strokeDasharray = `${circumference} ${circumference}`;
+      const offset = circumference - (percent / 100) * circumference;
+      scoreRingCircle.style.strokeDashoffset = offset;
+
+      reviewWrongBtn.disabled = incorrect === 0;
+      renderReviewList(false);
+      showScreen(resultsScreen);
+    }
+
+    function renderReviewList(wrongOnly) {
+      reviewListContainer.innerHTML = "";
+      reviewHeading.textContent = wrongOnly ? "مراجعة الإجابات الخاطئة" : "مراجعة الإجابات التفصيلية";
+      showAllReviewBtn.classList.toggle("hidden", !wrongOnly);
+
+      const items = activeQuestions
+        .map((q, idx) => ({ q, idx, userAns: userAnswers[idx] || "", ok: isAnswerCorrect(q, userAnswers[idx]) }))
+        .filter(item => (wrongOnly ? !item.ok : true));
+
+      if (items.length === 0) {
+        reviewListContainer.innerHTML = `
+          <div class="p-6 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+            درجة كاملة! لا توجد أي أخطاء لمراجعتها.
+          </div>
+        `;
+        return;
+      }
+
+      items.forEach(({ q, idx, userAns, ok }) => {
+        const card = document.createElement("div");
+        card.className = `p-4 sm:p-5 rounded-xl border space-y-3 ${
+          ok
+            ? "bg-emerald-50/40 dark:bg-[#0a0f0d] border-emerald-200 dark:border-emerald-700/60"
+            : "bg-rose-50/40 dark:bg-[#110a0d] border-rose-200 dark:border-rose-700/60"
+        }`;
+        const label = q.type === "fill" ? "الكلمة الصحيحة هي:" : "الإجابة الصحيحة هي:";
+        card.innerHTML = `
+          <div class="flex items-start justify-between gap-3">
+            <p class="font-en font-bold text-slate-900 dark:text-white text-sm sm:text-base flex-1" dir="ltr">
+              <span class="text-slate-500 dark:text-slate-400 mr-1.5">${idx + 1}.</span>${q.question}
+            </p>
+            <span class="shrink-0 px-2.5 py-1 rounded-full text-xs font-bold ${
+              ok
+                ? "bg-emerald-100 dark:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300"
+                : "bg-rose-100 dark:bg-rose-900/60 text-rose-700 dark:text-rose-300"
+            }">
+              ${ok ? "صحيح" : "خطأ"}
+            </span>
+          </div>
+          <div class="space-y-1.5 text-sm font-medium">
+            <p class="text-slate-700 dark:text-slate-300">
+              <span class="font-bold">إجابتك:</span>
+              <span class="font-en ${ok ? "text-emerald-700 dark:text-emerald-400 font-bold" : "text-rose-700 dark:text-rose-400 font-bold"}" dir="ltr">
+                ${userAns ? userAns : "لم تتم الإجابة"}
+              </span>
+            </p>
+            ${ok ? `
+              <p class="font-bold text-emerald-700 dark:text-emerald-400">إجابتك صحيحة أحسنت</p>
+            ` : `
+              <p class="text-slate-700 dark:text-slate-300">
+                <span class="font-bold">إجابة خاطئة! ${label}</span>
+                <span class="font-en text-emerald-700 dark:text-emerald-400 font-extrabold underline inline-block" dir="ltr">${q.correct}</span>
+              </p>
+            `}
+            <p class="leading-relaxed text-slate-700 dark:text-slate-200">${q.explanation}</p>
+            <p class="text-xs sm:text-sm font-bold text-slate-800 dark:text-violet-300 pt-1.5 border-t border-slate-200/70 dark:border-indigo-500/20">
+              معنى كلمة <span class="font-en font-extrabold inline-block" dir="ltr">${q.word}</span>: ${q.meaning}
+            </p>
+          </div>
+        `;
+        reviewListContainer.appendChild(card);
+      });
+    }
+
+    startQuizBtn.addEventListener("click", startQuiz);
+    retakeQuizBtn.addEventListener("click", startQuiz);
+    reviewWrongBtn.addEventListener("click", () => renderReviewList(true));
+    showAllReviewBtn.addEventListener("click", () => renderReviewList(false));
+    backHomeBtn.addEventListener("click", () => showScreen(homeScreen));
+    headerHomeBtn.addEventListener("click", () => showScreen(homeScreen));
+
+    // Initialize app
+    initTheme();
+    renderUnitCards();
+    updateSelectAllBtn();
+  </script>
+</body>
+</html>
