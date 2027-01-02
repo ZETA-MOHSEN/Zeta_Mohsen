@@ -21,11 +21,11 @@
           },
           colors: {
             brand: {
-              50: '#eef2ff',
-              100: '#e0e7ff',
-              500: '#6366f1',
-              600: '#4f46e5',
-              700: '#4338ca',
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
             }
           }
         }
@@ -57,20 +57,20 @@
 <body class="bg-white text-slate-900 dark:bg-black dark:text-white min-h-screen flex flex-col">
 
   <!-- Top Navigation Header -->
-  <header class="w-full border-b border-slate-200 dark:border-indigo-500/20 bg-white/90 dark:bg-[#050508]/90 backdrop-blur sticky top-0 z-30">
+  <header class="w-full border-b border-slate-200 dark:border-blue-500/20 bg-white/90 dark:bg-[#050508]/90 backdrop-blur sticky top-0 z-30">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <button id="headerHomeBtn" type="button" class="flex items-center gap-2.5 font-extrabold text-lg sm:text-xl tracking-tight text-indigo-600 dark:text-indigo-400 hover:opacity-80 transition">
-        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center shadow-md shadow-indigo-500/25">
+      <button id="headerHomeBtn" type="button" class="flex items-center gap-2.5 font-extrabold text-lg sm:text-xl tracking-tight text-blue-600 dark:text-blue-400 hover:opacity-80 transition">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-blue-500 text-white flex items-center justify-center shadow-md shadow-blue-500/20">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
           </svg>
         </span>
-        <span class="bg-gradient-to-l from-indigo-600 to-violet-600 dark:from-indigo-400 dark:to-violet-400 bg-clip-text text-transparent">اختبار مفردات اللغة الإنجليزية</span>
+        <span class="bg-gradient-to-l from-blue-600 to-blue-500 dark:from-blue-400 dark:to-sky-400 bg-clip-text text-transparent">اختبار مفردات اللغة الإنجليزية</span>
       </button>
 
       <!-- Dark / Light Mode Toggle -->
       <button id="themeToggle" type="button" aria-label="تبديل المظهر"
-        class="p-2.5 rounded-xl border border-slate-200 dark:border-indigo-500/30 bg-slate-100 dark:bg-[#0e0e16] text-slate-700 dark:text-amber-300 hover:bg-slate-200 dark:hover:bg-[#161624] transition">
+        class="p-2.5 rounded-xl border border-slate-200 dark:border-blue-500/30 bg-slate-100 dark:bg-[#0e0e16] text-slate-700 dark:text-amber-300 hover:bg-slate-200 dark:hover:bg-[#161624] transition">
         <svg id="sunIcon" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
         </svg>
@@ -96,11 +96,11 @@
       </div>
 
       <!-- Unit Selection Section -->
-      <div class="bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-indigo-500/20 rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
+      <div class="bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-blue-500/20 rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <h2 class="text-lg font-bold text-slate-900 dark:text-white">اختر الوحدات</h2>
           <button id="selectAllUnitsBtn" type="button"
-            class="text-sm font-bold px-3.5 py-1.5 rounded-lg bg-indigo-50 dark:bg-indigo-500/15 text-indigo-600 dark:text-indigo-300 border border-transparent dark:border-indigo-500/30 hover:bg-indigo-100 dark:hover:bg-indigo-500/25 transition">
+            class="text-sm font-bold px-3.5 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-500/15 text-blue-600 dark:text-blue-300 border border-transparent dark:border-blue-500/30 hover:bg-blue-100 dark:hover:bg-blue-500/25 transition">
             تحديد الكل (48)
           </button>
         </div>
@@ -114,32 +114,32 @@
       </div>
 
       <!-- Quiz Settings Section -->
-      <div class="bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-indigo-500/20 rounded-2xl p-5 sm:p-6 shadow-sm space-y-5">
+      <div class="bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-blue-500/20 rounded-2xl p-5 sm:p-6 shadow-sm space-y-5">
         <h2 class="text-lg font-bold text-slate-900 dark:text-white">إعدادات الاختبار</h2>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <!-- Shuffle Questions Toggle -->
-          <label class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-indigo-500/20 bg-slate-50/70 dark:bg-[#101018] cursor-pointer hover:border-indigo-300 dark:hover:border-violet-500/50 transition">
+          <label class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-blue-500/20 bg-slate-50/70 dark:bg-[#101018] cursor-pointer hover:border-blue-300 dark:hover:border-blue-500/50 transition">
             <div>
               <p class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">ترتيب الأسئلة عشوائياً</p>
               <p class="text-xs text-slate-500 dark:text-slate-400">تغيير ترتيب الأسئلة في كل محاولة</p>
             </div>
             <div class="relative inline-block w-11 h-6 align-middle select-none shrink-0" dir="ltr">
               <input type="checkbox" id="shuffleQuestionsToggle" checked class="sr-only peer" />
-              <div class="w-11 h-6 bg-slate-300 dark:bg-slate-800 rounded-full peer peer-checked:bg-gradient-to-r peer-checked:from-indigo-600 peer-checked:to-violet-600 transition-colors"></div>
+              <div class="w-11 h-6 bg-slate-300 dark:bg-slate-800 rounded-full peer peer-checked:bg-gradient-to-r peer-checked:from-blue-600 peer-checked:to-blue-600 transition-colors"></div>
               <div class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform peer-checked:translate-x-5"></div>
             </div>
           </label>
 
           <!-- Shuffle Options Toggle -->
-          <label class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-indigo-500/20 bg-slate-50/70 dark:bg-[#101018] cursor-pointer hover:border-indigo-300 dark:hover:border-violet-500/50 transition">
+          <label class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-blue-500/20 bg-slate-50/70 dark:bg-[#101018] cursor-pointer hover:border-blue-300 dark:hover:border-blue-500/50 transition">
             <div>
               <p class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">ترتيب الخيارات عشوائياً</p>
               <p class="text-xs text-slate-500 dark:text-slate-400">خلط خيارات الإجابة داخل كل سؤال</p>
             </div>
             <div class="relative inline-block w-11 h-6 align-middle select-none shrink-0" dir="ltr">
               <input type="checkbox" id="shuffleOptionsToggle" checked class="sr-only peer" />
-              <div class="w-11 h-6 bg-slate-300 dark:bg-slate-800 rounded-full peer peer-checked:bg-gradient-to-r peer-checked:from-indigo-600 peer-checked:to-violet-600 transition-colors"></div>
+              <div class="w-11 h-6 bg-slate-300 dark:bg-slate-800 rounded-full peer peer-checked:bg-gradient-to-r peer-checked:from-blue-600 peer-checked:to-blue-600 transition-colors"></div>
               <div class="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow transition-transform peer-checked:translate-x-5"></div>
             </div>
           </label>
@@ -149,15 +149,15 @@
         <div class="space-y-2.5">
           <p class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">طريقة التصحيح</p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <label class="relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-indigo-600 bg-indigo-50/60 dark:bg-indigo-500/10 dark:border-violet-500" id="gradingInstantCard">
-              <input type="radio" name="gradingMode" value="instant" checked class="mt-1 accent-violet-600" />
+            <label class="relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-blue-600 bg-blue-50/60 dark:bg-blue-500/10 dark:border-blue-500" id="gradingInstantCard">
+              <input type="radio" name="gradingMode" value="instant" checked class="mt-1 accent-blue-600" />
               <div>
                 <p class="font-bold text-slate-900 dark:text-white text-sm">التصحيح الفوري</p>
                 <p class="text-xs text-slate-500 dark:text-slate-400">إظهار الإجابة الصحيحة فوراً بعد كل سؤال</p>
               </div>
             </label>
-            <label class="relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-slate-200 dark:border-indigo-500/20 dark:bg-[#101018] hover:border-slate-300 dark:hover:border-indigo-500/40" id="gradingEndCard">
-              <input type="radio" name="gradingMode" value="end" class="mt-1 accent-violet-600" />
+            <label class="relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-slate-200 dark:border-blue-500/20 dark:bg-[#101018] hover:border-slate-300 dark:hover:border-blue-500/40" id="gradingEndCard">
+              <input type="radio" name="gradingMode" value="end" class="mt-1 accent-blue-600" />
               <div>
                 <p class="font-bold text-slate-900 dark:text-white text-sm">التصحيح بعد الانتهاء</p>
                 <p class="text-xs text-slate-500 dark:text-slate-400">عرض جميع النتائج والتصحيح في نهاية الاختبار</p>
@@ -170,7 +170,7 @@
       <!-- Start Quiz Button -->
       <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
         <button id="startQuizBtn" type="button"
-          class="w-full sm:w-auto px-10 py-4 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 active:scale-[0.99] text-white font-extrabold text-lg shadow-lg shadow-violet-600/30 transition flex items-center justify-center gap-2">
+          class="w-full sm:w-auto px-10 py-4 rounded-2xl bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 active:scale-[0.99] text-white font-extrabold text-lg shadow-lg shadow-blue-600/25 transition flex items-center justify-center gap-2">
           <span>ابدأ الاختبار</span>
           <svg class="w-5 h-5 rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
@@ -182,13 +182,13 @@
     <!-- ==================== 2. QUIZ SCREEN (ALL QUESTIONS VERTICALLY STACKED) ==================== -->
     <section id="quizScreen" class="hidden fade-in space-y-6">
       <!-- Sticky Top Performance Progress Bar -->
-      <div class="sticky top-16 z-20 bg-white/95 dark:bg-black/95 backdrop-blur py-3 border-b border-slate-200/80 dark:border-indigo-500/20 space-y-2">
+      <div class="sticky top-16 z-20 bg-white/95 dark:bg-black/95 backdrop-blur py-3 border-b border-slate-200/80 dark:border-blue-500/20 space-y-2">
         <div class="flex items-center justify-between text-sm font-bold">
           <span id="progressText" class="text-slate-700 dark:text-slate-200">تم حل 0 من 48 سؤال</span>
-          <span id="progressPercent" class="text-indigo-600 dark:text-violet-400">0%</span>
+          <span id="progressPercent" class="text-blue-600 dark:text-blue-400">0%</span>
         </div>
         <div class="w-full h-3 bg-slate-200 dark:bg-[#141420] rounded-full overflow-hidden">
-          <div id="progressBar" class="h-full bg-gradient-to-r from-indigo-600 to-violet-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+          <div id="progressBar" class="h-full bg-gradient-to-r from-blue-600 to-blue-400 rounded-full transition-all duration-300" style="width: 0%"></div>
         </div>
       </div>
 
@@ -211,7 +211,7 @@
 
     <!-- ==================== 3. RESULTS SCREEN (ARABIC RTL) ==================== -->
     <section id="resultsScreen" class="hidden fade-in space-y-6">
-      <div class="bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-indigo-500/20 rounded-2xl p-6 sm:p-8 shadow-sm text-center space-y-6">
+      <div class="bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-blue-500/20 rounded-2xl p-6 sm:p-8 shadow-sm text-center space-y-6">
         <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">انتهى الاختبار!</h2>
 
         <!-- Summary Ring -->
@@ -219,7 +219,7 @@
           <div class="relative w-36 h-36">
             <svg class="w-full h-full" viewBox="0 0 120 120">
               <circle class="text-slate-200 dark:text-[#161624]" stroke-width="10" stroke="currentColor" fill="transparent" r="52" cx="60" cy="60" />
-              <circle id="scoreRingCircle" class="progress-ring-circle text-indigo-600 dark:text-violet-500" stroke-width="10" stroke-linecap="round" stroke="currentColor" fill="transparent" r="52" cx="60" cy="60" />
+              <circle id="scoreRingCircle" class="progress-ring-circle text-blue-600 dark:text-blue-500" stroke-width="10" stroke-linecap="round" stroke="currentColor" fill="transparent" r="52" cx="60" cy="60" />
             </svg>
             <div class="absolute inset-0 flex flex-col items-center justify-center">
               <span id="scorePercentText" class="text-3xl font-extrabold text-slate-900 dark:text-white">0%</span>
@@ -228,7 +228,7 @@
           </div>
 
           <div class="grid grid-cols-3 gap-4 text-center">
-            <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#101018] border border-slate-200 dark:border-indigo-500/20">
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#101018] border border-slate-200 dark:border-blue-500/20">
               <p id="totalCountText" class="text-2xl font-extrabold text-slate-900 dark:text-white">0</p>
               <p class="text-xs font-bold text-slate-500 dark:text-slate-400 mt-0.5">الإجمالي</p>
             </div>
@@ -246,15 +246,19 @@
         <!-- Action Buttons -->
         <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
           <button id="retakeQuizBtn" type="button"
-            class="px-5 py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-bold transition shadow-md shadow-violet-600/25">
+            class="px-5 py-3 rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 text-white font-bold transition shadow-md shadow-blue-600/20">
             إعادة الاختبار
           </button>
-          <button id="reviewWrongBtn" type="button"
+          <button id="retakeWrongBtn" type="button"
             class="px-5 py-3 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold transition disabled:opacity-40 disabled:cursor-not-allowed">
+            إعادة الأخطاء فقط
+          </button>
+          <button id="reviewWrongBtn" type="button"
+            class="px-5 py-3 rounded-xl border border-rose-300 dark:border-rose-700/60 bg-rose-50 dark:bg-rose-950/35 text-rose-700 dark:text-rose-300 font-bold hover:bg-rose-100 dark:hover:bg-rose-950/55 transition disabled:opacity-40 disabled:cursor-not-allowed">
             مراجعة الأخطاء فقط
           </button>
           <button id="backHomeBtn" type="button"
-            class="px-5 py-3 rounded-xl border border-slate-300 dark:border-indigo-500/30 bg-white dark:bg-[#101018] text-slate-700 dark:text-slate-200 font-bold hover:bg-slate-100 dark:hover:bg-[#181826] transition">
+            class="px-5 py-3 rounded-xl border border-slate-300 dark:border-blue-500/30 bg-white dark:bg-[#101018] text-slate-700 dark:text-slate-200 font-bold hover:bg-slate-100 dark:hover:bg-[#181826] transition">
             العودة للرئيسية
           </button>
         </div>
@@ -264,7 +268,7 @@
       <div class="space-y-4">
         <div class="flex items-center justify-between">
           <h3 id="reviewHeading" class="text-lg font-bold text-slate-900 dark:text-white">مراجعة الإجابات التفصيلية</h3>
-          <button id="showAllReviewBtn" type="button" class="hidden text-sm font-bold text-indigo-600 dark:text-violet-400 hover:underline">
+          <button id="showAllReviewBtn" type="button" class="hidden text-sm font-bold text-blue-600 dark:text-blue-400 hover:underline">
             عرض جميع الأسئلة
           </button>
         </div>
@@ -531,149 +535,149 @@
       // --- UNIT 3 - What will they think of next ? (14 MCQ) ---
       {
         id: 31, unit: "unit3", type: "mcq", word: "circuits",
-        meaning: "دائرة كهربائية",
+        meaning: "دوائر كهربائية",
         explanation: "المسارات المغلقة التي يمر عبرها التيار الكهربائي داخل الأجهزة الإلكترونية.",
         question: 'What is the meaning of "circuits"?',
-        correct: "paths for electrical currents",
-        options: ["paths for electrical currents", "shortened", "covering a wide range or area", "extend across"]
+        correct: "paths for an electrical current",
+        options: ["paths for an electrical current", "very small particles", "covering a wide area", "to change completely"]
       },
       {
         id: 32, unit: "unit3", type: "mcq", word: "condensed",
-        meaning: "مختصر / ملخّص",
-        explanation: "تعني تقليل حجم شيء أو طوله ليكون أكثر اختصاراً وتركيزاً دون فقدان المعنى.",
+        meaning: "مكثّف / مختصر",
+        explanation: "تعني تقليل حجم شيء أو طوله ليكون أكثر تركيزاً واختصاراً دون فقدان المعنى.",
         question: 'What is the meaning of "condensed"?',
-        correct: "shortened",
-        options: ["shortened", "decided", "position in an ordered group", "paths for electrical currents"]
+        correct: "shortened; made more compact",
+        options: ["shortened; made more compact", "very old-fashioned", "hard to believe", "paths for an electrical current"]
       },
       {
         id: 33, unit: "unit3", type: "mcq", word: "determined",
-        meaning: "عازم / مصمّم",
-        explanation: "تصف الشخص الذي اتخذ قراره بإصرار وعزيمة ولا يتراجع بسهولة.",
+        meaning: "مصمّم / عازم",
+        explanation: "تصف الشخص الذي يقرر عمل شيء بإصرار وعزيمة ولا يتراجع بسهولة.",
         question: 'What is the meaning of "determined"?',
         correct: "decided",
-        options: ["decided", "shortened", "extend across", "covering a wide range or area"]
+        options: ["decided", "shortened; made more compact", "covering a wide area", "very loud"]
       },
       {
         id: 34, unit: "unit3", type: "mcq", word: "extensively",
         meaning: "على نطاق واسع",
-        explanation: "تُستخدم لوصف أمر يشمل نطاقاً أو مساحة واسعة من الأفكار أو التفاصيل.",
+        explanation: "تُستخدم لوصف أمر يحدث بشكل كبير وشامل ويشمل مساحات أو تفاصيل كثيرة.",
         question: 'What is the meaning of "extensively"?',
-        correct: "covering a wide range or area",
-        options: ["covering a wide range or area", "paths for electrical currents", "decided", "position in an ordered group"]
+        correct: "covering a wide area or range",
+        options: ["covering a wide area or range", "in a careful secret way", "decided", "paths for an electrical current"]
       },
       {
         id: 35, unit: "unit3", type: "mcq", word: "rank",
-        meaning: "منصب / رتبة",
-        explanation: "الموقع أو الدرجة التي يحتلها شخص أو شيء ضمن مجموعة مرتبة.",
+        meaning: "مرتبة / موقع",
+        explanation: "الموقع أو الدرجة التي يحتلها شخص أو شيء مقارنة بغيره ضمن قائمة أو ترتيب.",
         question: 'What is the meaning of "rank"?',
-        correct: "position in an ordered group",
-        options: ["position in an ordered group", "extend across", "shortened", "decided"]
+        correct: "position in an ordered list",
+        options: ["position in an ordered list", "covering a wide area or range", "decided", "strong disagreement or argument"]
       },
       {
         id: 36, unit: "unit3", type: "mcq", word: "span",
-        meaning: "امتد / غطّى",
-        explanation: "تعني الامتداد عبر فترة زمنية أو مسافة من بدايتها إلى نهايتها.",
+        meaning: "مدى / فترة زمنية",
+        explanation: "المدة الزمنية أو المسافة التي يمتد عليها شيء من بدايته إلى نهايته.",
         question: 'What is the meaning of "span"?',
-        correct: "extend across",
-        options: ["extend across", "position in an ordered group", "covering a wide range or area", "paths for electrical currents"]
+        correct: "extend across a period or distance",
+        options: ["extend across a period or distance", "position in an ordered list", "shortened; made more compact", "decided"]
       },
       {
-        id: 37, unit: "unit3", type: "mcq", word: "chain",
-        meaning: "سلسلة",
-        explanation: "مجموعة من المتاجر أو الشركات التجارية المملوكة لنفس الشركة الأم.",
-        question: 'What is the meaning of "chain"?',
-        correct: "a group of businesses owned by the same company",
-        options: ["a group of businesses owned by the same company", "producing a lot of money", "given an approximate cost", "frequent or usual"]
+        id: 37, unit: "unit3", type: "mcq", word: "no kidding",
+        meaning: "بجد؟ / غير معقول!",
+        explanation: "تعبير غير رسمي يُقال للتعبير عن الدهشة أو المفاجأة عند سماع خبر غير متوقع.",
+        question: 'What does "no kidding" mean?',
+        correct: "to express surprise or disbelief",
+        options: ["to express surprise or disbelief", "to ask for directions", "to say goodbye politely", "to agree without thinking"]
       },
       {
-        id: 38, unit: "unit3", type: "mcq", word: "commonplace",
-        meaning: "شائع / مألوف",
-        explanation: "تصف الشيء المعتاد أو المتكرر الذي يراه الناس باستمرار في حياتهم اليومية.",
-        question: 'What is the meaning of "commonplace"?',
-        correct: "frequent or usual",
-        options: ["frequent or usual", "extremely difficult", "expensive", "imitate"]
+        id: 38, unit: "unit3", type: "mcq", word: "lugging",
+        meaning: "يسحب / يحمل بشيء ثقيل",
+        explanation: "تعني حمل أو سحب شيء ثقيل جداً بمجهود وصعوبة.",
+        question: 'What does "lugging" mean?',
+        correct: "carrying something heavy with effort",
+        options: ["carrying something heavy with effort", "running very quickly", "throwing something away", "fixing an old machine"]
       },
       {
-        id: 39, unit: "unit3", type: "mcq", word: "estimated",
-        meaning: "مُقدَّر",
-        explanation: "تشير إلى تحديد تكلفة أو قيمة تقريبية لشيء ما بناءً على التقدير.",
-        question: 'What is the meaning of "estimated"?',
-        correct: "given an approximate cost",
-        options: ["given an approximate cost", "producing a lot of money", "a path in space followed by a planet, moon, or spacecraft", "a group of businesses owned by the same company"]
+        id: 39, unit: "unit3", type: "mcq", word: "ditch",
+        meaning: "يتخلّص من / يترك",
+        explanation: "تُستخدم بشكل غير رسمي بمعنى التخلص من شيء لم تعد ترغب فيه أو الاستغناء عنه.",
+        question: 'What does "ditch" mean?',
+        correct: "get rid of",
+        options: ["get rid of", "buy immediately", "borrow from a friend", "repair carefully"]
       },
       {
-        id: 40, unit: "unit3", type: "mcq", word: "lucrative",
-        meaning: "مُربح",
-        explanation: "تُطلق على العمل أو المشروع التجاري الذي يدرّ الكثير من المال والأرباح.",
-        question: 'What is the meaning of "lucrative"?',
-        correct: "producing a lot of money",
-        options: ["producing a lot of money", "expensive", "frequent or usual", "extremely difficult"]
+        id: 40, unit: "unit3", type: "mcq", word: "check out",
+        meaning: "يُلقي نظرة على / يفحص",
+        explanation: "تعني معاينة شيء ما أو تجربته للاطلاع عليه ومعرفة تفاصيله.",
+        question: 'What does "check out" mean?',
+        correct: "look at or examine something",
+        options: ["look at or examine something", "get rid of", "carrying something heavy with effort", "to express surprise or disbelief"]
       },
       {
-        id: 41, unit: "unit3", type: "mcq", word: "orbit",
-        meaning: "مدار",
-        explanation: "المسار المنحني في الفضاء الذي يسلكه كوكب أو قمر أو مركبة فضائية.",
-        question: 'What is the meaning of "orbit"?',
-        correct: "a path in space followed by a planet, moon, or spacecraft",
-        options: ["a path in space followed by a planet, moon, or spacecraft", "a group of businesses owned by the same company", "imitate", "given an approximate cost"]
+        id: 41, unit: "unit3", type: "mcq", word: "go with the flow",
+        meaning: "يجاري التيار / يتأقلم مع الوضع",
+        explanation: "تعني تقبّل ما يحدث بهدوء والتصرف كما يفعل الآخرون دون عناد أو قلق.",
+        question: 'What does "go with the flow" mean?',
+        correct: "accept things as they happen",
+        options: ["accept things as they happen", "look at or examine something", "get rid of", "stop working suddenly"]
       },
       {
-        id: 42, unit: "unit3", type: "mcq", word: "rigorous",
-        meaning: "صارم / دقيق",
-        explanation: "تصف عملاً أو تدريباً أو اختباراً شديد الصعوبة ويتطلب التزاماً ودقة عالية.",
-        question: 'What is the meaning of "rigorous"?',
-        correct: "extremely difficult",
-        options: ["extremely difficult", "frequent or usual", "producing a lot of money", "expensive"]
+        id: 42, unit: "unit3", type: "mcq", word: "in no time",
+        meaning: "بسرعة كبيرة / في لمح البصر",
+        explanation: "تعبير يدل على حدوث أمر أو إنجازه خلال وقت قصير جداً.",
+        question: 'What does "in no time" mean?',
+        correct: "very quickly",
+        options: ["very quickly", "accept things as they happen", "after a long delay", "carrying something heavy with effort"]
       },
       {
-        id: 43, unit: "unit3", type: "mcq", word: "simulate",
-        meaning: "يحاكي",
-        explanation: "تعني تقليد موقف أو ظروف حقيقية لغرض التدريب أو التجربة.",
-        question: 'What is the meaning of "simulate"?',
-        correct: "imitate",
-        options: ["imitate", "given an approximate cost", "a path in space followed by a planet, moon, or spacecraft", "extremely difficult"]
+        id: 43, unit: "unit3", type: "mcq", word: "scrap",
+        meaning: "يُلغي / يستغني عن",
+        explanation: "تعني إلغاء خطة أو التخلص من شيء قديم لم يعد صالحاً للاستخدام.",
+        question: 'What does "scrap" mean?',
+        correct: "cancel or discard",
+        options: ["cancel or discard", "very quickly", "accept things as they happen", "extend across a period or distance"]
       },
       {
-        id: 44, unit: "unit3", type: "mcq", word: "steep",
-        meaning: "باهظ",
-        explanation: "تُستخدم هنا لوصف سعر مرتفع جداً ومكلف بشكل ملحوظ.",
-        question: 'What is the meaning of "steep"?',
-        correct: "expensive",
-        options: ["expensive", "producing a lot of money", "frequent or usual", "imitate"]
+        id: 44, unit: "unit3", type: "mcq", word: "breakthrough",
+        meaning: "اختراق علمي / إنجاز كبير",
+        explanation: "اكتشاف أو تطور مهم يفتح آفاقاً جديدة لحل مشكلة كانت صعبة.",
+        question: 'What is the meaning of "breakthrough"?',
+        correct: "an important new discovery or development",
+        options: ["an important new discovery or development", "cancel or discard", "position in an ordered list", "paths for an electrical current"]
       },
 
       // --- UNIT 5 - Do you really need it ? (4 MCQ) ---
       {
-        id: 45, unit: "unit5", type: "mcq", word: "broke",
-        meaning: "مفلس / نفدت نقوده",
-        explanation: "تعبير غير رسمي يُستخدم لوصف الشخص الذي لم يتبقَّ لديه أي مال.",
-        question: 'What does "broke" mean?',
-        correct: "out of money",
-        options: ["out of money", "waste money", "spend up to the limit", "leave quickly"]
+        id: 45, unit: "unit5", type: "mcq", word: "admire",
+        meaning: "يُعجب بـ / يحترم",
+        explanation: "الشعور بالإعجاب والتقدير تجاه شخص أو عمل مميز.",
+        question: 'What is the meaning of "admire"?',
+        correct: "respect and look up to",
+        options: ["respect and look up to", "spend money carelessly", "complain loudly", "ignore completely"]
       },
       {
-        id: 46, unit: "unit5", type: "mcq", word: "blow",
-        meaning: "يبذّر / يضيّع المال",
-        explanation: "تعني إنفاق المال بسرعة وبلا تخطيط على أشياء غير ضرورية.",
-        question: 'What does "blow" mean?',
-        correct: "waste money",
-        options: ["waste money", "out of money", "spend up to the limit", "leave quickly"]
+        id: 46, unit: "unit5", type: "mcq", word: "brand",
+        meaning: "علامة تجارية",
+        explanation: "الاسم أو الشعار الذي يميّز منتجات شركة معينة عن غيرها في السوق.",
+        question: 'What is the meaning of "brand"?',
+        correct: "a particular company's name or label for a product",
+        options: ["a particular company's name or label for a product", "respect and look up to", "the price after a discount", "a store that sells food"]
       },
       {
-        id: 47, unit: "unit5", type: "mcq", word: "max out",
-        meaning: "يستنفد الحد الأقصى للإنفاق",
-        explanation: "تُستخدم غالباً مع بطاقات الائتمان وتعني الإنفاق حتى الوصول للحد الأعلى المسموح به.",
-        question: 'What does "max out" mean?',
-        correct: "spend up to the limit",
-        options: ["spend up to the limit", "out of money", "waste money", "leave quickly"]
+        id: 47, unit: "unit5", type: "mcq", word: "consumer",
+        meaning: "مستهلك",
+        explanation: "الشخص الذي يشتري المنتجات أو يستخدم الخدمات للاستفادة الشخصية.",
+        question: 'What is the meaning of "consumer"?',
+        correct: "a person who buys goods or services",
+        options: ["a person who buys goods or services", "a person who manufactures products", "an important new discovery or development", "respect and look up to"]
       },
       {
-        id: 48, unit: "unit5", type: "mcq", word: "beat it",
-        meaning: "ينصرف بسرعة / يغادر فوراً",
-        explanation: "تعبير غير رسمي يُقال بمعنى المغادرة أو الانصراف من المكان بسرعة.",
-        question: 'What does "beat it" mean?',
-        correct: "leave quickly",
-        options: ["leave quickly", "out of money", "waste money", "spend up to the limit"]
+        id: 48, unit: "unit5", type: "mcq", word: "exclusive",
+        meaning: "حصري / مقتصر على فئة معينة",
+        explanation: "تُطلق على الشيء المميز الذي لا يُتاح إلا لمجموعة محدودة من الناس أو في مكان واحد.",
+        question: 'What is the meaning of "exclusive"?',
+        correct: "available only to a select group",
+        options: ["available only to a select group", "a person who buys goods or services", "a particular company's name or label for a product", "very quickly"]
       }
     ];
 
@@ -683,6 +687,7 @@
     let userAnswers = {}; // questionId -> chosen string
     let gradingMode = "instant";
     let showWrongOnly = false;
+    let lastWrongQuestions = [];
 
     // ==================== DOM ELEMENTS ====================
     const homeScreen = document.getElementById("homeScreen");
@@ -715,6 +720,7 @@
     const incorrectCountText = document.getElementById("incorrectCountText");
 
     const retakeQuizBtn = document.getElementById("retakeQuizBtn");
+    const retakeWrongBtn = document.getElementById("retakeWrongBtn");
     const reviewWrongBtn = document.getElementById("reviewWrongBtn");
     const backHomeBtn = document.getElementById("backHomeBtn");
     const reviewHeading = document.getElementById("reviewHeading");
@@ -768,8 +774,8 @@
         card.type = "button";
         card.className = `text-left p-4 rounded-xl border-2 transition flex items-center justify-between gap-3 ${
           isSelected
-            ? "border-indigo-600 bg-indigo-50/70 dark:bg-indigo-500/15 dark:border-violet-500"
-            : "border-slate-200 dark:border-indigo-500/20 bg-slate-50/60 dark:bg-[#101018] hover:border-indigo-300 dark:hover:border-indigo-500/40"
+            ? "border-blue-600 bg-blue-50/70 dark:bg-blue-500/15 dark:border-blue-500"
+            : "border-slate-200 dark:border-blue-500/20 bg-slate-50/60 dark:bg-[#101018] hover:border-blue-300 dark:hover:border-blue-500/40"
         }`;
         card.dir = "ltr";
         card.innerHTML = `
@@ -779,7 +785,7 @@
           </div>
           <span class="w-6 h-6 rounded-lg shrink-0 flex items-center justify-center border-2 transition ${
             isSelected
-              ? "bg-indigo-600 dark:bg-violet-600 border-indigo-600 dark:border-violet-600 text-white"
+              ? "bg-blue-600 dark:bg-blue-600 border-blue-600 dark:border-blue-600 text-white"
               : "border-slate-300 dark:border-slate-600 bg-white dark:bg-transparent"
           }">
             ${isSelected ? '<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>' : ""}
@@ -825,11 +831,11 @@
       const selected = document.querySelector('input[name="gradingMode"]:checked').value;
       gradingMode = selected;
       if (selected === "instant") {
-        gradingInstantCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-indigo-600 bg-indigo-50/60 dark:bg-indigo-500/10 dark:border-violet-500";
-        gradingEndCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-slate-200 dark:border-indigo-500/20 dark:bg-[#101018] hover:border-slate-300 dark:hover:border-indigo-500/40";
+        gradingInstantCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-blue-600 bg-blue-50/60 dark:bg-blue-500/10 dark:border-blue-500";
+        gradingEndCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-slate-200 dark:border-blue-500/20 dark:bg-[#101018] hover:border-slate-300 dark:hover:border-blue-500/40";
       } else {
-        gradingEndCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-indigo-600 bg-indigo-50/60 dark:bg-indigo-500/10 dark:border-violet-500";
-        gradingInstantCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-slate-200 dark:border-indigo-500/20 dark:bg-[#101018] hover:border-slate-300 dark:hover:border-indigo-500/40";
+        gradingEndCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-blue-600 bg-blue-50/60 dark:bg-blue-500/10 dark:border-blue-500";
+        gradingInstantCard.className = "relative flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer transition border-slate-200 dark:border-blue-500/20 dark:bg-[#101018] hover:border-slate-300 dark:hover:border-blue-500/40";
       }
     }
 
@@ -838,18 +844,23 @@
     });
 
     // ==================== QUIZ LOGIC ====================
-    function buildQuiz() {
-      if (selectedUnitIds.size === 0) {
-        unitWarning.classList.remove("hidden");
-        return;
+    function buildQuiz(customPool = null) {
+      let pool;
+      if (Array.isArray(customPool)) {
+        if (customPool.length === 0) return;
+        pool = [...customPool];
+      } else {
+        if (selectedUnitIds.size === 0) {
+          unitWarning.classList.remove("hidden");
+          return;
+        }
+        unitWarning.classList.add("hidden");
+        pool = QUESTION_BANK.filter(q => selectedUnitIds.has(q.unit));
       }
-      unitWarning.classList.add("hidden");
 
       gradingMode = document.querySelector('input[name="gradingMode"]:checked').value;
       const shouldShuffleQ = shuffleQuestionsToggle.checked;
       const shouldShuffleO = shuffleOptionsToggle.checked;
-
-      let pool = QUESTION_BANK.filter(q => selectedUnitIds.has(q.unit));
 
       // Keep fill-in-the-blank questions strictly as they are (same order, same options) when shuffled off,
       // and keep WORD_BANK order untouched even if option shuffling is enabled.
@@ -891,13 +902,13 @@
       activeQuestions.forEach((q, idx) => {
         const card = document.createElement("article");
         card.id = `q-card-${q.id}`;
-        card.className = "bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-indigo-500/20 rounded-2xl p-5 sm:p-6 shadow-sm space-y-4 transition";
+        card.className = "bg-white dark:bg-[#0a0a0f] border border-slate-200 dark:border-blue-500/20 rounded-2xl p-5 sm:p-6 shadow-sm space-y-4 transition";
 
         const unitObj = UNITS.find(u => u.id === q.unit);
         const unitLabel = unitObj ? unitObj.name : q.unit;
         const typeBadge = q.type === "fill"
           ? `<span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-amber-50 dark:bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-500/30">إكمال الجملة</span>`
-          : `<span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-500/30">اختيار من متعدد</span>`;
+          : `<span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-500/15 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-500/30">اختيار من متعدد</span>`;
 
         const headerHtml = `
           <div class="flex flex-wrap items-center justify-between gap-2">
@@ -924,7 +935,7 @@
               <div dir="ltr" class="flex flex-wrap gap-2.5" id="options-${q.id}">
                 ${q.renderedOptions.map(opt => `
                   <button type="button" data-qid="${q.id}" data-val="${escapeHtml(opt)}"
-                    class="option-btn font-en px-4 py-2.5 rounded-xl border-2 text-sm sm:text-base font-semibold transition border-slate-200 dark:border-indigo-500/25 bg-slate-50 dark:bg-[#101018] text-slate-800 dark:text-slate-100 hover:border-indigo-400 dark:hover:border-violet-400">
+                    class="option-btn font-en px-4 py-2.5 rounded-xl border-2 text-sm sm:text-base font-semibold transition border-slate-200 dark:border-blue-500/25 bg-slate-50 dark:bg-[#101018] text-slate-800 dark:text-slate-100 hover:border-blue-400 dark:hover:border-blue-400">
                     ${escapeHtml(opt)}
                   </button>
                 `).join("")}
@@ -937,7 +948,7 @@
             <div dir="ltr" class="grid grid-cols-1 gap-2.5" id="options-${q.id}">
               ${q.renderedOptions.map(opt => `
                 <button type="button" data-qid="${q.id}" data-val="${escapeHtml(opt)}"
-                  class="option-btn font-en w-full text-left px-4 py-3 rounded-xl border-2 text-sm sm:text-base font-medium transition border-slate-200 dark:border-indigo-500/25 bg-slate-50 dark:bg-[#101018] text-slate-800 dark:text-slate-100 hover:border-indigo-400 dark:hover:border-violet-400">
+                  class="option-btn font-en w-full text-left px-4 py-3 rounded-xl border-2 text-sm sm:text-base font-medium transition border-slate-200 dark:border-blue-500/25 bg-slate-50 dark:bg-[#101018] text-slate-800 dark:text-slate-100 hover:border-blue-400 dark:hover:border-blue-400">
                   ${escapeHtml(opt)}
                 </button>
               `).join("")}
@@ -974,15 +985,15 @@
         buttons.forEach(btn => {
           const val = btn.dataset.val;
           btn.disabled = true;
-          btn.classList.remove("hover:border-indigo-400", "dark:hover:border-violet-400");
+          btn.classList.remove("hover:border-blue-400", "dark:hover:border-blue-400");
 
           if (val === q.correct) {
             btn.className = btn.className
-              .replace(/border-slate-200|dark:border-indigo-500\/25|bg-slate-50|dark:bg-\[#101018\]|text-slate-800|dark:text-slate-100/g, "")
+              .replace(/border-slate-200|dark:border-blue-500\/25|bg-slate-50|dark:bg-\[#101018\]|text-slate-800|dark:text-slate-100/g, "")
               + " border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-200 font-bold";
           } else if (val === chosenVal && !isCorrect) {
             btn.className = btn.className
-              .replace(/border-slate-200|dark:border-indigo-500\/25|bg-slate-50|dark:bg-\[#101018\]|text-slate-800|dark:text-slate-100/g, "")
+              .replace(/border-slate-200|dark:border-blue-500\/25|bg-slate-50|dark:bg-\[#101018\]|text-slate-800|dark:text-slate-100/g, "")
               + " border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-800 dark:text-rose-200 font-bold";
           } else {
             btn.classList.add("opacity-50");
@@ -1012,14 +1023,14 @@
           if (q.type === "fill") {
             btn.className = `option-btn font-en px-4 py-2.5 rounded-xl border-2 text-sm sm:text-base font-semibold transition ${
               val === chosenVal
-                ? "border-indigo-600 bg-indigo-50 dark:bg-indigo-500/20 dark:border-violet-500 text-indigo-900 dark:text-white"
-                : "border-slate-200 dark:border-indigo-500/25 bg-slate-50 dark:bg-[#101018] text-slate-800 dark:text-slate-100 hover:border-indigo-400 dark:hover:border-violet-400"
+                ? "border-blue-600 bg-blue-50 dark:bg-blue-500/20 dark:border-blue-500 text-blue-900 dark:text-white"
+                : "border-slate-200 dark:border-blue-500/25 bg-slate-50 dark:bg-[#101018] text-slate-800 dark:text-slate-100 hover:border-blue-400 dark:hover:border-blue-400"
             }`;
           } else {
             btn.className = `option-btn font-en w-full text-left px-4 py-3 rounded-xl border-2 text-sm sm:text-base font-medium transition ${
               val === chosenVal
-                ? "border-indigo-600 bg-indigo-50 dark:bg-indigo-500/20 dark:border-violet-500 text-indigo-900 dark:text-white font-semibold"
-                : "border-slate-200 dark:border-indigo-500/25 bg-slate-50 dark:bg-[#101018] text-slate-800 dark:text-slate-100 hover:border-indigo-400 dark:hover:border-violet-400"
+                ? "border-blue-600 bg-blue-50 dark:bg-blue-500/20 dark:border-blue-500 text-blue-900 dark:text-white font-semibold"
+                : "border-slate-200 dark:border-blue-500/25 bg-slate-50 dark:bg-[#101018] text-slate-800 dark:text-slate-100 hover:border-blue-400 dark:hover:border-blue-400"
             }`;
           }
         });
@@ -1054,6 +1065,11 @@
         scoreRingCircle.style.strokeDashoffset = offset;
       });
 
+      lastWrongQuestions = activeQuestions.filter(q => userAnswers[q.id] !== q.correct);
+      retakeWrongBtn.disabled = lastWrongQuestions.length === 0;
+      retakeWrongBtn.textContent = lastWrongQuestions.length > 0
+        ? `إعادة الأخطاء فقط (${lastWrongQuestions.length})`
+        : "إعادة الأخطاء فقط";
       reviewWrongBtn.disabled = incorrectCount === 0;
       showWrongOnly = false;
       renderReviewList();
@@ -1105,10 +1121,15 @@
     }
 
     // ==================== EVENT LISTENERS ====================
-    startQuizBtn.addEventListener("click", buildQuiz);
+    startQuizBtn.addEventListener("click", () => buildQuiz());
     finishBtn.addEventListener("click", showResults);
 
-    retakeQuizBtn.addEventListener("click", buildQuiz);
+    retakeQuizBtn.addEventListener("click", () => buildQuiz());
+    retakeWrongBtn.addEventListener("click", () => {
+      if (lastWrongQuestions.length > 0) {
+        buildQuiz(lastWrongQuestions);
+      }
+    });
     backHomeBtn.addEventListener("click", () => showScreen(homeScreen));
     headerHomeBtn.addEventListener("click", () => showScreen(homeScreen));
 
